@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "K7qcHKpBCuc=",
+  "success": true,
+  "projectFilePath": "/home/n4rtod/Desktop/freelancing/osint/ocr_poc_linux/Perform_OCR_Linux/Perform_OCR_Linux.csproj",
+  "expectedPackageFiles": [
+    "/home/n4rtod/.nuget/packages/bitmiracle.libtiff.net/2.4.649/bitmiracle.libtiff.net.2.4.649.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/microsoft.netcore.platforms/2.0.0/microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/microsoft.netcore.targets/1.1.0/microsoft.netcore.targets.1.1.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/skiasharp/3.116.1/skiasharp.3.116.1.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/skiasharp.nativeassets.macos/3.116.1/skiasharp.nativeassets.macos.3.116.1.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/skiasharp.nativeassets.win32/3.116.1/skiasharp.nativeassets.win32.3.116.1.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/syncfusion.compression.net.core/30.2.6/syncfusion.compression.net.core.30.2.6.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/syncfusion.licensing/30.2.6/syncfusion.licensing.30.2.6.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/syncfusion.pdf.imaging.net.core/30.2.6/syncfusion.pdf.imaging.net.core.30.2.6.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/syncfusion.pdf.net.core/30.2.6/syncfusion.pdf.net.core.30.2.6.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/syncfusion.pdf.ocr.net.core/30.2.6/syncfusion.pdf.ocr.net.core.30.2.6.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.io/4.3.0/system.io.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.reflection/4.3.0/system.reflection.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.reflection.emit/4.3.0/system.reflection.emit.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.reflection.emit.ilgeneration/4.3.0/system.reflection.emit.ilgeneration.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.reflection.primitives/4.3.0/system.reflection.primitives.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.runtime/4.3.0/system.runtime.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.text.encoding/4.3.0/system.text.encoding.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.text.encoding.codepages/4.4.0/system.text.encoding.codepages.4.4.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/system.threading.tasks/4.3.0/system.threading.tasks.4.3.0.nupkg.sha512",
+    "/home/n4rtod/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.19/microsoft.netcore.app.host.linux-x64.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}
